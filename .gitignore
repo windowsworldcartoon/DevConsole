@@ -1,0 +1,9 @@
+build
+node_modules
+dist
+client_secret_289457168258-hkol0mg2t56t3cnito8grh2rj2b6hnjm.apps.googleusercontent.com.json
+pyinstaller.spec
+DevConsole.py
+DevConsole.pyw
+DevConsole.spec
+commands.txt
